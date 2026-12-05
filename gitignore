@@ -1,0 +1,17 @@
+# Carpetas de salida que genera Spark
+salida_punto*/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Sistema / editores
+.DS_Store
+.vscode/
+.idea/
